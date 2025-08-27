@@ -1,0 +1,41 @@
+AGREEMENT FOR SERVICES
+
+This Agreement is made on the 26th day of August, 2025, between:
+
+1. Alpha Tech Solutions Pvt. Ltd., having its registered office at 123 Business Park, New Delhi, India (hereinafter referred to as "Service Provider"), 
+
+AND
+
+2. Beta Innovations Pvt. Ltd., having its registered office at 456 Corporate Tower, Mumbai, India (hereinafter referred to as "Client").
+
+WHEREAS:
+
+A. The Service Provider has expertise in providing Artificial Intelligence and Data Analytics services.  
+B. The Client wishes to engage the Service Provider for the development of a custom AI-based solution.  
+
+NOW, THEREFORE, the parties agree as follows:
+
+1. Scope of Work  
+   The Service Provider shall design, develop, and deliver an AI solution as per the specifications agreed upon in Annexure A.
+
+2. Term  
+   This Agreement shall commence on the date first written above and shall continue for a period of 12 months unless terminated earlier.
+
+3. Payment  
+   The Client agrees to pay the Service Provider a total fee of INR 20,00,000 (Indian Rupees Twenty Lakhs) in four equal installments.
+
+4. Confidentiality  
+   Both parties shall maintain strict confidentiality of all shared information and shall not disclose it to any third party without prior written consent.
+
+5. Governing Law  
+   This Agreement shall be governed by and construed in accordance with the laws of India. Disputes shall be subject to the exclusive jurisdiction of the courts of New Delhi.
+
+IN WITNESS WHEREOF, the parties hereto have executed this Agreement on the day and year first above written.
+
+Signed for and on behalf of Alpha Tech Solutions Pvt. Ltd.  
+____________________________  
+Authorized Signatory  
+
+Signed for and on behalf of Beta Innovations Pvt. Ltd.  
+____________________________  
+Authorized Signatory  
